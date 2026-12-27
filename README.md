@@ -47,3 +47,8 @@ prompt_scorer.py
 requirements.txt
 sample_prompts.csv
 README.md
+```
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
